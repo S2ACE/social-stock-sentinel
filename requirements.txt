@@ -1,0 +1,4 @@
+twifork
+google-genai
+yfinance
+requests
