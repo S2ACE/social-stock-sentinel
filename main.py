@@ -6,7 +6,7 @@ import requests
 import yfinance as yf
 from google import genai
 from google.genai import types
-from twifork import Client
+from twikit import Client
 
 GEMINI_API_KEY = os.environ["GEMINI_API_KEY"].strip()
 DISCORD_WEBHOOK_URL = os.environ["DISCORD_WEBHOOK_URL"].strip()
